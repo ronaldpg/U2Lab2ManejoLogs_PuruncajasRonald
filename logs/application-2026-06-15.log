@@ -1,0 +1,17 @@
+2026-06-15T22:44:46.955Z [INFO]: Servidor iniciado en http://localhost:3000
+2026-06-15T22:45:12.869Z [INFO]: Consulta de lista de usuarios
+2026-06-15T22:45:12.884Z [HTTP]: GET /users 200 53 - 9.973 ms
+2026-06-15T22:45:12.974Z [WARN]: 404 - Ruta no encontrada: /favicon.ico
+2026-06-15T22:45:12.978Z [HTTP]: GET /favicon.ico 404 18 - 3.032 ms
+2026-06-15T22:45:30.828Z [DEBUG]: Consulta de usuario con ID: noNumber
+2026-06-15T22:45:30.829Z [WARN]: ID no valido: noNumber
+2026-06-15T22:45:30.834Z [HTTP]: GET /users/noNumber 400 24 - 5.228 ms
+2026-06-15T22:45:36.636Z [WARN]: 404 - Ruta no encontrada: /users/id/1
+2026-06-15T22:45:36.639Z [HTTP]: GET /users/id/1 404 18 - 1.768 ms
+2026-06-15T22:45:49.701Z [DEBUG]: Consulta de usuario con ID: 999
+2026-06-15T22:45:49.702Z [ERROR]: Usuario prohibido
+2026-06-15T22:45:49.710Z [ERROR]: Error no controlado: Usuario prohibido
+2026-06-15T22:45:49.712Z [HTTP]: GET /users/999 500 26 - 9.986 ms
+2026-06-15T23:18:07.548Z [INFO]: Servidor iniciado en http://localhost:3000
+2026-06-15T23:18:50.763Z [DEBUG]: Resumen generado con éxito desde el archivo: application-2026-06-15.log
+2026-06-15T23:18:50.772Z [HTTP]: GET /logs/resumen 200 48 - 11.929 ms
